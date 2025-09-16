@@ -1,0 +1,83 @@
+:root{
+  --bg:#f7f7f7;
+  --card:#fff;
+  --accent:#333;
+}
+*{box-sizing:border-box;font-family:Arial, Helvetica, sans-serif}
+body{margin:0;background:var(--bg);color:var(--accent)}
+.site-header{
+  background:var(--card);
+  border-bottom:2px solid #ddd;
+  padding:20px;
+  font-size:22px;
+  font-weight:600;
+  text-align:left;
+  width:100%;
+  box-shadow:0 1px 0 rgba(0,0,0,0.02);
+}
+.container{
+  display:flex;
+  gap:20px;
+  padding:20px;
+  max-width:1100px;
+  margin:20px auto;
+}
+.left-col, .right-col{
+  flex:1;
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+}
+.card{
+  background:var(--card);
+  border:1px solid #ddd;
+  padding:18px;
+  border-radius:4px;
+}
+.card h2{margin:0 0 12px 0;font-size:18px}
+form label{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin:8px 0;
+  gap:12px;
+}
+form label input[type="text"],
+form label input[type="date"],
+form label input[type="number"],
+form label input{
+  width:60%;
+  padding:8px;
+  border:1px solid #ccc;
+  border-radius:4px;
+}
+.form-actions{display:flex;justify-content:flex-end;margin-top:10px;}
+.form-actions button{
+  padding:8px 14px;border-radius:6px;border:1px solid #999;background:#fff;cursor:pointer;
+}
+
+/* posters */
+.posters-list{
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+.poster{
+  display:flex;
+  gap:12px;
+  align-items:center;
+  padding:8px 0;
+  border-bottom:1px solid #eee;
+}
+.poster img{
+  width:60px;height:60px;border:1px solid #ddd;background:#fafafa;object-fit:cover;
+}
+.poster .meta{font-size:14px}
+.poster .meta .title{font-weight:600}
+.poster .meta .sub{font-size:13px;color:#555}
+
+/* table */
+.table-wrap{overflow:auto}
+table{border-collapse:collapse;width:100%}
+th, td{border:1px solid #ddd;padding:8px;text-align:left}
+thead th{background:#fafafa}

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Placement Cell</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">Placement Cell</header>
+
+  <main class="container">
+    <section class="left-col">
+      <div class="card">
+        <h2>Student Details</h2>
+        <form id="studentForm">
+          <label>Name <input name="name" required /></label>
+          <label>Register Number <input name="registerNumber" required /></label>
+          <label>10th Marks <input name="marks10" /></label>
+          <label>12th Marks <input name="marks12" /></label>
+          <label>Semester Results <input name="semesterResults" /></label>
+          <label>Consolidated Aggregate <input name="consolidatedAggregate" /></label>
+          <div class="form-actions">
+            <button type="submit">Submit</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="card">
+        <h2>Upload Placement Offers</h2>
+        <form id="offerForm" enctype="multipart/form-data">
+          <label>Student Name <input name="studentName" required /></label>
+          <label>Register Number <input name="registerNumber" required /></label>
+          <label>Company <input name="company" required /></label>
+          <label>Date of Offer <input name="dateOfOffer" type="date" /></label>
+          <label>Roles <input name="roles" /></label>
+          <label>Offer Letter <input name="offerLetter" type="file" /></label>
+          <div class="form-actions">
+            <button type="submit">Upload</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="right-col">
+      <div class="card">
+        <h2>Placement Posters</h2>
+        <div id="postersList" class="posters-list">
+          <!-- poster cards inserted here -->
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Companies Visiting</h2>
+        <div class="table-wrap">
+          <table id="companiesTable">
+            <thead>
+              <tr><th>Company</th><th>Date</th><th>Roles</th></tr>
+            </thead>
+            <tbody>
+              <!-- rows inserted here -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
